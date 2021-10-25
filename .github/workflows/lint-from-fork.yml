@@ -1,4 +1,4 @@
-name: Lint
+name: Lint From Fork
 
 on:
   pull_request_target:

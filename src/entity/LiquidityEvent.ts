@@ -1,4 +1,4 @@
-import { EventType } from "./EventType";
+import { EventType } from "../enum/EventType";
 import JSBI from "jsbi";
 
 export interface LiquidityEvent {
